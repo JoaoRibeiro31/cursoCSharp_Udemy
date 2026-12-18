@@ -9,24 +9,31 @@ namespace CursoCSharp.Fundamentos
         public static void Executar()
         {
             var num1 = 3;
-            num1 += 10;
+            num1 = 7; 
+            num1 += 10; // num1 = num1 + 10;
+            num1 -= 3; // num1 = num1 - 3;
+            num1 *= 5; // num1 = num1 * 5;
+            num1 /= 2; // num1 = num1 / 2;
+
             Console.WriteLine(num1);
 
-            var num2 = 3;
-            num2 -= 10;
-            Console.WriteLine(num2);
-            
-            var num3 = 3;
-            num3 *= 10;
-            Console.WriteLine(num3);
-            
-            var num4 = 10;
-            num4 /= 2;
-            Console.WriteLine(num4);
-            
-            var num5 = 10;
-            num5 %= 3;
-            Console.WriteLine(num5);
+            int a = 2;
+            int b = a;
+
+            a++; // a = a +1;
+            b--; // b = b - 1;
+
+            Console.WriteLine($" {a} {b}");
+
+            // Não se preocupe com o código
+            dynamic c = new System.Dynamic.ExpandoObject();
+            c.nome = "João";
+
+            dynamic d = c;
+            d.nome = "Maria";
+
+            Console.WriteLine(c.nome);
+
         }
     }
 }
