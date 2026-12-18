@@ -8,13 +8,18 @@ namespace CursoCSharp.Fundamentos
     {
         public static void Executar()
         {
-            // >, >=, <, <=, ==, !=
-            bool ehDeMaior = 18 >= 18;
-            Console.WriteLine(ehDeMaior);
-            int a = 5;
-            int b = 3;
-            bool resultado = a != b;
-            Console.WriteLine(resultado);
+            //double nota = 6.0;
+            Console.Write("Digite a nota: ");
+            double.TryParse(Console.ReadLine(), out double nota);
+            double notaDeCorte = 7.0;
+
+            Console.WriteLine("Nota inválida? {0}", nota > 10.0);
+            Console.WriteLine("Nota inválida? {0}", nota < 0.0);
+            Console.WriteLine("Nota perfeita? {0}", nota == 10.0);
+            Console.WriteLine("Tem como melhorar? {0}", nota != 10.0);
+            Console.WriteLine("Passou por média? {0}", nota >= notaDeCorte);
+            Console.WriteLine("Recuperação? {0}", nota < notaDeCorte);
+            Console.WriteLine("Reprovado? {0}", nota < 3.0);
         }
     }
 }

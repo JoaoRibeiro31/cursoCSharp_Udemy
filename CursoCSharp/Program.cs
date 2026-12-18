@@ -21,11 +21,10 @@ namespace CursoCSharp
                 {"Conversões - Fundamentos", Conversoes.Executar },
                 {"Operadores Aritméticos - Fundamentos", OperadoresAritmeticos.Executar },
                 {"Operadores Relacionais - Fundamentos", OperadoresRelacionais.Executar },
-               //{"Operadores Lógicos - Fundamentos", OperadoresLogicos.Executar },
+                {"Operadores Lógicos - Fundamentos", OperadoresLogicos.Executar },
                //{"Operadores de Atribuição - Fundamentos", OperadoresDeAtribuicao.Executar },
                //{"Operadores Unários - Fundamentos", OperadoresUnarios.Executar },
                //{"Operador Ternário - Fundamentos", OperadorTernario.Executar }
-
             });
 
             central.SelecionarEExecutar();
